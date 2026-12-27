@@ -1,6 +1,6 @@
 HTTP/1.0 200 OK
 content-type: application/json
-content-length: 578
+content-length: 660
 date: Thu, 01 Jan 1970 00:00:00 GMT
 
 {
@@ -39,6 +39,11 @@ date: Thu, 01 Jan 1970 00:00:00 GMT
       "previous_version": "0x05000000",
       "current_version": "0x06000000",
       "epoch": "411392"
+    },
+    {
+      "previous_version": "0x06000000",
+      "current_version": "0x07000000",
+      "epoch": "505600"
     }
   ]
 }
